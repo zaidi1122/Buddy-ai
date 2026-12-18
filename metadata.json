@@ -1,0 +1,6 @@
+{
+  "name": "Buddy AI",
+  "description": "Buddy AI desktop assistant dashboard and backend foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
